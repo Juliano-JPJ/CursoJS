@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nacionalidade</title>
+</head>
+<body>
+    <h1>Sistema de Nacionalidades</h1>
+    Digite o país em que você nasceu: <input type="text" name="nac" id="nac"> 
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="res">
+
+    </div>
+    <script>
+        function verificar() {
+            let txtnac = document.querySelector('input#nac')
+            let res = document.querySelector('div#res')
+            let nac = txtnac.value
+            res.innerHTML = `<p>Seu país: ${nac}</p>`
+            if (nac == 'Brasil') {
+                res.innerHTML += `Portanto você é Brasileiro`
+            } else {
+                res.innerHTML += `Então você é estrangeiro`
+            }
+        }
+    </script>
+</body>
+</html>
